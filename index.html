@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Flipper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🪙 Coin Flipper</h1>
+        
+        <div class="coin-display" id="coinDisplay">
+            <div class="placeholder">Click to flip!</div>
+        </div>
+        
+        <button class="flip-btn" id="flipBtn" onclick="flipCoin()">
+            Flip Coin
+        </button>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-label">Heads</div>
+                <div class="stat-value" id="headsCount">0</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Tails</div>
+                <div class="stat-value" id="tailsCount">0</div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
